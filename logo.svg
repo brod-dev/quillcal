@@ -1,0 +1,24 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="quillcal logo">
+  <defs>
+    <clipPath id="card"><rect x="20" y="26" width="72" height="72" rx="12"/></clipPath>
+  </defs>
+  <!-- calendar page -->
+  <rect x="20" y="26" width="72" height="72" rx="12" fill="#faf6ee" stroke="#14343a" stroke-width="4"/>
+  <!-- header band -->
+  <path d="M20 38 a12 12 0 0 1 12 -12 h48 a12 12 0 0 1 12 12 v6 H20 Z" fill="#1f6f78"/>
+  <!-- binding rings -->
+  <rect x="36" y="16" width="6" height="20" rx="3" fill="#14343a"/>
+  <rect x="70" y="16" width="6" height="20" rx="3" fill="#14343a"/>
+  <!-- date grid dots, color-coded like the app -->
+  <g clip-path="url(#card)">
+    <circle cx="38" cy="60" r="4" fill="#c8802d"/>
+    <circle cx="56" cy="60" r="4" fill="#5f8f7a"/>
+    <circle cx="74" cy="60" r="4" fill="#7a6a86"/>
+    <circle cx="38" cy="78" r="4" fill="#c9c0b0"/>
+    <circle cx="56" cy="78" r="4" fill="#c9c0b0"/>
+  </g>
+  <!-- quill nib stroke -->
+  <path d="M60 92 L96 40" fill="none" stroke="#c8802d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M96 40 l6 -12 -12 6 Z" fill="#14343a"/>
+  <path d="M74 78 l10 -3 -3 10 Z" fill="#c8802d"/>
+</svg>

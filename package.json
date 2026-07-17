@@ -1,0 +1,14 @@
+{
+  "name": "quillcal",
+  "version": "1.0.0",
+  "description": "Turn a plain-text list of events into a shareable .ics calendar file — from your terminal.",
+  "bin": { "quillcal": "bin/quillcal.js" },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/quillcal.js"
+  },
+  "keywords": ["calendar", "ics", "icalendar", "cli", "events", "scheduling"],
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin", "src", "samples"]
+}
