@@ -1,0 +1,26 @@
+# A season of studio workshops, written by hand and shared as one calendar.
+name: Riverside Studio — Fall Workshops
+tz: America/New_York
+
+2026-09-08 18:30-20:30 Intro to Watercolor
+  at: Riverside Studio, 12 Mill Street
+  note: All materials provided. Wear something you can get paint on.
+  alarm: 1d, 1h
+  repeat: weekly x6
+
+2026-09-12 10:00-16:00 Weekend Ceramics Intensive
+  at: Riverside Studio, Kiln Room
+  note: Lunch included. Limited to 8 seats.
+  alarm: 2d
+
+2026-10-03..2026-10-04 Regional Makers Fair
+  at: Downtown Armory
+  note: Two full days — come find our booth.
+
+2026-10-17 19:00-21:00 Life Drawing Open Session
+  at: Riverside Studio, Main Hall
+  repeat: monthly x3
+  alarm: 3h
+
+2026-11-26 Studio Closed — Holiday
+  note: We reopen the following Monday.
